@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240" role="img" aria-label="Perfil Técnico e Fluxo de Engenharia">
+  <defs>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f6f9fc"/>
+    </linearGradient>
+    <linearGradient id="pipeFlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="50%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .flow-dash {
+      stroke-dasharray: 6 10;
+      animation: flowDown 2.2s linear infinite;
+    }
+    @keyframes flowDown {
+      from { stroke-dashoffset: 32; }
+      to { stroke-dashoffset: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .flow-dash { animation: none; }
+    }
+  </style>
+
+  <!-- Left Tile: Perfil Técnico (516 x 238) -->
+  <g>
+    <rect x="1" y="1" width="516" height="238" rx="16" fill="url(#cardGrad)" stroke="#d6e0ec" stroke-width="1"/>
+    <rect x="26" y="24" width="22" height="3" rx="1.5" fill="#0284c7"/>
+    <text x="56" y="29" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#0284c7">01 // PERFIL TÉCNICO</text>
+
+    <text x="26" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" letter-spacing="-0.3" fill="#0f172a">Engenharia Web orientada à qualidade</text>
+
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.2" fill="#475569">
+      <text x="26" y="92">Desenvolvedor de software e graduando em <tspan font-weight="600" fill="#0f172a">Análise e Desenvolvimento</tspan></text>
+      <text x="26" y="112"><tspan font-weight="600" fill="#0f172a">de Sistemas</tspan> no <tspan font-weight="600" fill="#0f172a">CEUB</tspan> (4º semestre · conclusão Jul/2027), atuando</text>
+      <text x="26" y="132">simultaneamente na <tspan font-weight="600" fill="#0f172a">G4F Soluções Corporativas</tspan> e no <tspan font-weight="600" fill="#0f172a">Grupo Cevicom</tspan>.</text>
+
+      <text x="26" y="164">Atuação centrada em aplicações web <tspan font-weight="600" fill="#0f172a">MVC</tspan>, <tspan font-weight="600" fill="#0f172a">APIs RESTful</tspan> e bancos</text>
+      <text x="26" y="184">relacionais — com código orientado a <tspan font-weight="600" fill="#0f172a">POO</tspan>, <tspan font-weight="600" fill="#0f172a">manutenibilidade</tspan>,</text>
+      <text x="26" y="204"><tspan font-weight="600" fill="#0f172a">mitigação de XSS</tspan> e cultura prática de <tspan font-weight="600" fill="#0f172a">testes automatizados E2E</tspan>.</text>
+    </g>
+  </g>
+
+  <!-- Right Tile: Engineering Pipeline Visual (346 x 238) -->
+  <g transform="translate(533, 0)">
+    <rect x="0" y="1" width="346" height="238" rx="16" fill="url(#cardGrad)" stroke="#d6e0ec" stroke-width="1"/>
+    <text x="24" y="29" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#64748b">02 // CICLO DE ENGENHARIA</text>
+
+    <!-- Animated Vertical Connector Rail (aligned to exact center x=48 of icon badges) -->
+    <line x1="48" y1="86" x2="48" y2="184" stroke="#d6e0ec" stroke-width="2"/>
+    <line class="flow-dash" x1="48" y1="86" x2="48" y2="184" stroke="url(#pipeFlow)" stroke-width="2.2" stroke-linecap="round"/>
+
+    <!-- Node 1: Architecture -->
+    <g transform="translate(24, 48)">
+      <rect x="0" y="0" width="298" height="48" rx="11" fill="#ffffff" stroke="#dce4ef" stroke-width="1"/>
+      <rect x="10" y="10" width="28" height="28" rx="7" fill="rgba(2, 132, 199, 0.08)" stroke="rgba(2, 132, 199, 0.25)" stroke-width="1"/>
+      <g transform="translate(16.5, 16.5) scale(0.6250)" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></g>
+      <text x="48" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Arquitetura Web &amp; APIs</text>
+      <text x="48" y="38" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#64748b">MVC · POO · PHP · CakePHP · Flask · TS</text>
+    </g>
+
+    <!-- Node 2: Data & AppSec -->
+    <g transform="translate(24, 108)">
+      <rect x="0" y="0" width="298" height="48" rx="11" fill="#ffffff" stroke="#dce4ef" stroke-width="1"/>
+      <rect x="10" y="10" width="28" height="28" rx="7" fill="rgba(79, 70, 229, 0.08)" stroke="rgba(79, 70, 229, 0.24)" stroke-width="1"/>
+      <g transform="translate(16.5, 16.5) scale(0.6250)" fill="none" stroke="#4f46e5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></g>
+      <text x="48" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Integridade &amp; AppSec</text>
+      <text x="48" y="38" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#64748b">MySQL · PDO · Sanitização XSS</text>
+    </g>
+
+    <!-- Node 3: Quality & E2E -->
+    <g transform="translate(24, 168)">
+      <rect x="0" y="0" width="298" height="48" rx="11" fill="#ffffff" stroke="#dce4ef" stroke-width="1"/>
+      <rect x="10" y="10" width="28" height="28" rx="7" fill="rgba(5, 150, 105, 0.09)" stroke="rgba(5, 150, 105, 0.28)" stroke-width="1"/>
+      <g transform="translate(16.5, 16.5) scale(0.6250)" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></g>
+      <text x="48" y="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Qualidade &amp; Automação E2E</text>
+      <text x="48" y="38" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#64748b">Playwright · Prevenção de Regressões</text>
+    </g>
+  </g>
+</svg>

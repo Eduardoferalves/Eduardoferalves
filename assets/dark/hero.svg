@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="304" viewBox="0 0 880 304" role="img" aria-label="Eduardo Fernandes Alves — Software Developer, Web Engineering &amp; Quality-First Development">
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131a26"/>
+      <stop offset="100%" stop-color="#0d121b"/>
+    </linearGradient>
+    <radialGradient id="heroGlow" cx="76%" cy="18%" r="54%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#818cf8" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gridFade" cx="55%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="880" height="304" fill="url(#gridFade)"/>
+    </mask>
+    <pattern id="dotPattern" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#475569" opacity="0.22"/>
+    </pattern>
+    <linearGradient id="topSpecular" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="termTopGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="heroClip">
+      <rect x="1" y="1" width="878" height="302" rx="18"/>
+    </clipPath>
+    <clipPath id="termClip">
+      <rect x="526" y="72" width="326" height="206" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .pulse-dot { animation: pulse 2.6s ease-in-out infinite; transform-origin: 41px 31px; }
+    .pulse-ring { animation: ring 2.6s ease-out infinite; transform-origin: 41px 31px; }
+    .cursor { animation: blink 1.15s steps(1, end) infinite; }
+    .shimmer { animation: sweep 7s ease-in-out infinite; }
+    .term-dot { animation: pulse 2.2s ease-in-out infinite; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+    @keyframes ring {
+      0% { opacity: 0.65; transform: scale(0.9); }
+      70%, 100% { opacity: 0; transform: scale(2.2); }
+    }
+    @keyframes blink {
+      0%, 52% { opacity: 1; }
+      53%, 100% { opacity: 0; }
+    }
+    @keyframes sweep {
+      0%, 100% { transform: translateX(-140px); opacity: 0.35; }
+      50% { transform: translateX(140px); opacity: 0.9; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse-dot, .pulse-ring, .cursor, .shimmer, .term-dot { animation: none; }
+    }
+  </style>
+
+  <!-- Main Card Base -->
+  <g clip-path="url(#heroClip)">
+    <rect x="1" y="1" width="878" height="302" rx="18" fill="url(#heroBg)"/>
+    <rect x="1" y="1" width="878" height="302" fill="url(#dotPattern)" mask="url(#gridMask)"/>
+    <rect x="1" y="1" width="878" height="302" fill="url(#heroGlow)"/>
+    <rect class="shimmer" x="210" y="1" width="460" height="2" fill="url(#topSpecular)"/>
+  </g>
+  <rect x="1" y="1" width="878" height="302" rx="18" fill="none" stroke="#222d3f" stroke-width="1"/>
+
+  <!-- Top Chrome Status Bar -->
+  <g>
+    <rect x="28" y="19" width="274" height="24" rx="12" fill="rgba(52, 211, 153, 0.11)" stroke="rgba(52, 211, 153, 0.30)" stroke-width="1"/>
+    <circle class="pulse-ring" cx="41" cy="31" r="4.5" fill="none" stroke="#34d399" stroke-width="1.2"/>
+    <circle class="pulse-dot" cx="41" cy="31" r="3.4" fill="#34d399"/>
+    <text x="53" y="34.7" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="0.6" fill="#34d399">ACTIVE</text>
+    <text x="98" y="34.7" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#6e7b8f">·</text>
+    <text x="109" y="34.7" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="500" letter-spacing="0.35" fill="#94a3b8">DUAL DEV TRACK · BRASÍLIA, DF</text>
+
+    <text x="852" y="34.5" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="0.4" fill="#6e7b8f">ADS · CEUB '27   /   @Eduardoferalves</text>
+    <line x1="28" y1="56" x2="852" y2="56" stroke="#1a2333" stroke-width="1"/>
+  </g>
+
+  <!-- Left Editorial Identity -->
+  <g>
+    <text x="30" y="88" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6" fill="#38bdf8">SOFTWARE DEVELOPER  //  WEB ENGINEERING</text>
+
+    <text x="30" y="129" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.8" fill="#f0f6fc">Eduardo Fernandes Alves</text>
+
+    <text x="30" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14.5" fill="#94a3b8">
+      Construindo aplicações web em <tspan font-weight="600" fill="#f0f6fc">MVC</tspan>, <tspan font-weight="600" fill="#f0f6fc">APIs RESTful</tspan> e bancos
+    </text>
+    <text x="30" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14.5" fill="#94a3b8">
+      relacionais com foco em <tspan font-weight="600" fill="#f0f6fc">POO</tspan>, <tspan font-weight="600" fill="#f0f6fc">AppSec (XSS)</tspan> e <tspan font-weight="600" fill="#f0f6fc">Playwright E2E</tspan>.
+    </text>
+
+    <!-- Informational Engineering Chips (distinct from clickable CTAs) -->
+    <g transform="translate(30, 206)">
+      <rect x="0" y="0" width="114" height="29" rx="8" fill="#121926" stroke="#243044" stroke-width="1"/>
+      <g transform="translate(11, 7.5) scale(0.5833)" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></g>
+      <text x="31" y="18.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" font-weight="600" fill="#cbd5e1">MVC &amp; REST</text>
+
+      <rect x="124" y="0" width="128" height="29" rx="8" fill="#121926" stroke="#243044" stroke-width="1"/>
+      <g transform="translate(135, 7.5) scale(0.5833)" fill="none" stroke="#818cf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></g>
+      <text x="155" y="18.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" font-weight="600" fill="#cbd5e1">XSS &amp; AppSec</text>
+
+      <rect x="262" y="0" width="142" height="29" rx="8" fill="#121926" stroke="#243044" stroke-width="1"/>
+      <g transform="translate(273, 7.5) scale(0.5833)" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></g>
+      <text x="293" y="18.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" font-weight="600" fill="#cbd5e1">Playwright E2E</text>
+    </g>
+
+    <!-- Bottom Signature Line -->
+    <text x="30" y="271" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" fill="#6e7b8f">
+      G4F Soluções Corporativas  ·  Grupo Cevicom  ·  Quality-First Craft
+    </text>
+  </g>
+
+  <!-- Right Live Code Inspector Window (Dark Obsidian in both themes for Stripe/Vercel contrast) -->
+  <g>
+    <g clip-path="url(#termClip)">
+      <rect x="526" y="72" width="326" height="206" rx="12" fill="#080c13"/>
+      <rect x="526" y="72" width="326" height="29" fill="#0d131f"/>
+      <rect x="546" y="72.5" width="286" height="1.5" fill="url(#termTopGlow)"/>
+      <line x1="526" y1="101" x2="852" y2="101" stroke="#1b2638" stroke-width="1"/>
+
+      <!-- Terminal Window Dots -->
+      <circle cx="543" cy="86.5" r="4" fill="#ef4444" opacity="0.82"/>
+      <circle cx="556" cy="86.5" r="4" fill="#f59e0b" opacity="0.82"/>
+      <circle cx="569" cy="86.5" r="4" fill="#22c55e" opacity="0.82"/>
+      <text x="689" y="90" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="500" fill="#94a3b8">profile.config.ts</text>
+      <rect x="822" y="78.5" width="20" height="16" rx="4" fill="rgba(56,189,248,0.14)"/>
+      <text x="832" y="90" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="700" fill="#38bdf8">TS</text>
+
+      <!-- Code Lines (explicit column x-alignment for cross-browser precision) -->
+      <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.1">
+        <text x="539" y="122" fill="#475569">1</text>
+        <text x="556" y="122"><tspan fill="#c084fc">const</tspan> <tspan fill="#e2e8f0">engineer</tspan> <tspan fill="#64748b">=</tspan> <tspan fill="#94a3b8">{</tspan></text>
+
+        <text x="539" y="140" fill="#475569">2</text>
+        <text x="566" y="140"><tspan fill="#7dd3fc">role</tspan><tspan fill="#64748b">:</tspan></text>
+        <text x="618" y="140"><tspan fill="#86efac">"Web Developer"</tspan><tspan fill="#64748b">,</tspan></text>
+
+        <text x="539" y="158" fill="#475569">3</text>
+        <text x="566" y="158"><tspan fill="#7dd3fc">teams</tspan><tspan fill="#64748b">:</tspan></text>
+        <text x="618" y="158"><tspan fill="#94a3b8">[</tspan><tspan fill="#86efac">"G4F"</tspan><tspan fill="#64748b">, </tspan><tspan fill="#86efac">"Cevicom"</tspan><tspan fill="#94a3b8">]</tspan><tspan fill="#64748b">,</tspan></text>
+
+        <text x="539" y="176" fill="#475569">4</text>
+        <text x="566" y="176"><tspan fill="#7dd3fc">core</tspan><tspan fill="#64748b">:</tspan></text>
+        <text x="618" y="176"><tspan fill="#94a3b8">[</tspan><tspan fill="#86efac">"PHP"</tspan><tspan fill="#64748b">, </tspan><tspan fill="#86efac">"CakePHP"</tspan><tspan fill="#64748b">, </tspan><tspan fill="#86efac">"TS"</tspan><tspan fill="#94a3b8">]</tspan><tspan fill="#64748b">,</tspan></text>
+
+        <text x="539" y="194" fill="#475569">5</text>
+        <text x="566" y="194"><tspan fill="#7dd3fc">data</tspan><tspan fill="#64748b">:</tspan></text>
+        <text x="618" y="194"><tspan fill="#94a3b8">[</tspan><tspan fill="#86efac">"MySQL"</tspan><tspan fill="#64748b">, </tspan><tspan fill="#86efac">"PDO"</tspan><tspan fill="#64748b">, </tspan><tspan fill="#86efac">"SQL"</tspan><tspan fill="#94a3b8">]</tspan><tspan fill="#64748b">,</tspan></text>
+
+        <text x="539" y="212" fill="#475569">6</text>
+        <text x="566" y="212"><tspan fill="#7dd3fc">appsec</tspan><tspan fill="#64748b">:</tspan></text>
+        <text x="618" y="212"><tspan fill="#86efac">"XSS &amp; Zero Regressions"</tspan><tspan fill="#64748b">,</tspan></text>
+
+        <text x="539" y="230" fill="#475569">7</text>
+        <text x="566" y="230"><tspan fill="#7dd3fc">e2e</tspan><tspan fill="#64748b">:</tspan></text>
+        <text x="618" y="230"><tspan fill="#86efac">"Playwright"</tspan></text>
+
+        <text x="539" y="247" fill="#475569">8</text>
+        <text x="556" y="247"><tspan fill="#94a3b8">}</tspan> <tspan fill="#c084fc">as const</tspan><tspan fill="#64748b">;</tspan></text>
+        <rect class="cursor" x="639" y="237" width="6.5" height="12.5" rx="1.2" fill="#38bdf8"/>
+      </g>
+
+      <!-- Terminal Footer Status Bar -->
+      <line x1="526" y1="255" x2="852" y2="255" stroke="#182234" stroke-width="1"/>
+      <rect x="526" y="255" width="326" height="23" fill="#0b101b"/>
+      <circle class="term-dot" cx="541" cy="266.5" r="3" fill="#34d399"/>
+      <text x="550" y="270" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.6" font-weight="500" fill="#34d399">quality-gates: passing</text>
+      <text x="840" y="270" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.4" fill="#64748b">main · UTF-8</text>
+    </g>
+    <rect x="526" y="72" width="326" height="206" rx="12" fill="none" stroke="#1f2b3d" stroke-width="1"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="78" viewBox="0 0 880 78" role="img" aria-label="Aberto a conexões técnicas e troca de experiências em engenharia de software.">
+  <defs>
+    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d121b"/>
+      <stop offset="50%" stop-color="#131a26"/>
+      <stop offset="100%" stop-color="#0d121b"/>
+    </linearGradient>
+    <linearGradient id="footerGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="878" height="76" rx="14" fill="url(#footerBg)" stroke="#222d3f" stroke-width="1"/>
+  <rect x="200" y="75.5" width="480" height="2" rx="1" fill="url(#footerGlow)"/>
+
+  <text x="440" y="34" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f0f6fc">
+    Aberto a conexões técnicas e troca de experiências em engenharia de software.
+  </text>
+  <text x="440" y="55" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" letter-spacing="0.6" fill="#6e7b8f">
+    EDUARDO FERNANDES ALVES  ·  BRASÍLIA, DF  ·  WEB ENGINEERING &amp; QUALITY-FIRST
+  </text>
+</svg>

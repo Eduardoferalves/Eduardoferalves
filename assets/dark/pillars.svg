@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240" role="img" aria-label="Pilares de Engenharia: Arquitetura e Código Limpo, Integridade de Dados, Qualidade e AppSec">
+  <defs>
+    <linearGradient id="pillarCard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#131a26"/>
+      <stop offset="100%" stop-color="#0d121b"/>
+    </linearGradient>
+  </defs>
+
+  
+    <g>
+      <text x="2" y="15" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#38bdf8">05</text>
+      <text x="26" y="15" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#6e7b8f">//</text>
+      <text x="48" y="15" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.3" fill="#94a3b8">PILARES DE ENGENHARIA</text>
+      <line x1="228" y1="11.5" x2="699" y2="11.5" stroke="#222d3f" stroke-width="1"/>
+      <text x="878" y="15" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="0.8" fill="#6e7b8f">ENGINEERING PRINCIPLES</text>
+    </g>
+  
+        <g transform="translate(1, 34)">
+          <rect x="0" y="0" width="282" height="204" rx="16" fill="url(#pillarCard)" stroke="#222d3f" stroke-width="1"/>
+          <rect x="22" y="0.5" width="72" height="2" rx="1" fill="#38bdf8" opacity="0.85"/>
+
+          <!-- Icon Tile -->
+          <rect x="22" y="22" width="38" height="38" rx="10" fill="rgba(56, 189, 248, 0.11)" stroke="rgba(56, 189, 248, 0.30)" stroke-width="1"/>
+          <g transform="translate(32, 32) scale(0.7500)" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></g>
+
+          <!-- Editorial Index Watermark -->
+          <text x="260" y="52" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="28" font-weight="800" fill="rgba(148, 163, 184, 0.08)">01</text>
+
+          <!-- Title -->
+          <text x="22" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#f0f6fc">Arquitetura &amp; Código Limpo</text>
+          <line x1="22" y1="108" x2="260" y2="108" stroke="#1a2333" stroke-width="1"/>
+
+          <!-- Body -->
+          <text x="22" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.2" fill="#94a3b8">Desenvolvimento estruturado em <tspan font-weight="600" fill="#f0f6fc">MVC</tspan>,</text><text x="22" y="151" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.2" fill="#94a3b8"><tspan font-weight="600" fill="#f0f6fc">POO</tspan> e <tspan font-weight="600" fill="#f0f6fc">APIs RESTful</tspan>, com separação</text><text x="22" y="170" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.2" fill="#94a3b8">clara de responsabilidades, legibilidade</text><text x="22" y="189" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.2" fill="#94a3b8">e evolução contínua sem dívida técnica.</text>
+        </g>
+        <g transform="translate(299, 34)">
+          <rect x="0" y="0" width="282" height="204" rx="16" fill="url(#pillarCard)" stroke="#222d3f" stroke-width="1"/>
+          <rect x="22" y="0.5" width="72" height="2" rx="1" fill="#818cf8" opacity="0.85"/>
+
+          <!-- Icon Tile -->
+          <rect x="22" y="22" width="38" height="38" rx="10" fill="rgba(129, 140, 248, 0.12)" stroke="rgba(129, 140, 248, 0.30)" stroke-width="1"/>
+          <g transform="translate(32, 32) scale(0.7500)" fill="none" stroke="#818cf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></g>
+
+          <!-- Editorial Index Watermark -->
+          <text x="260" y="52" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="28" font-weight="800" fill="rgba(148, 163, 184, 0.08)">02</text>
+
+          <!-- Title -->
+          <text x="22" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#f0f6fc">Integridade de Dados</text>
+          <line x1="22" y1="108" x2="260" y2="108" stroke="#1a2333" stroke-width="1"/>
+
+          <!-- Body -->
+          <text x="22" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.2" fill="#94a3b8">Modelagem e consultas relacionais</text><text x="22" y="151" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.2" fill="#94a3b8">seguras em <tspan font-weight="600" fill="#f0f6fc">MySQL</tspan> e <tspan font-weight="600" fill="#f0f6fc">PDO</tspan>, assegurando</text><text x="22" y="170" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.2" fill="#94a3b8">consistência transacional e validação</text><text x="22" y="189" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.2" fill="#94a3b8">rigorosa de regras de negócio.</text>
+        </g>
+        <g transform="translate(597, 34)">
+          <rect x="0" y="0" width="282" height="204" rx="16" fill="url(#pillarCard)" stroke="#222d3f" stroke-width="1"/>
+          <rect x="22" y="0.5" width="72" height="2" rx="1" fill="#34d399" opacity="0.85"/>
+
+          <!-- Icon Tile -->
+          <rect x="22" y="22" width="38" height="38" rx="10" fill="rgba(52, 211, 153, 0.11)" stroke="rgba(52, 211, 153, 0.30)" stroke-width="1"/>
+          <g transform="translate(32, 32) scale(0.7500)" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></g>
+
+          <!-- Editorial Index Watermark -->
+          <text x="260" y="52" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="28" font-weight="800" fill="rgba(148, 163, 184, 0.08)">03</text>
+
+          <!-- Title -->
+          <text x="22" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#f0f6fc">Qualidade &amp; AppSec</text>
+          <line x1="22" y1="108" x2="260" y2="108" stroke="#1a2333" stroke-width="1"/>
+
+          <!-- Body -->
+          <text x="22" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.2" fill="#94a3b8">Prevenção de defeitos desde o código:</text><text x="22" y="151" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.2" fill="#94a3b8">sanitização contra <tspan font-weight="600" fill="#f0f6fc">XSS</tspan>, validação de</text><text x="22" y="170" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.2" fill="#94a3b8">contratos de API e automação de fluxos</text><text x="22" y="189" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.2" fill="#94a3b8">críticos com <tspan font-weight="600" fill="#f0f6fc">Playwright</tspan>.</text>
+        </g>
+</svg>
